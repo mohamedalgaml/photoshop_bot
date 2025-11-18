@@ -43,12 +43,21 @@ class QuranCloudAPI:
         self.max_retries = 3
         self.retry_delay = 1.0
         
-        # تعيين الترجمات المدعومة
+        # تعيين الترجمات المدعومة - موسّعة لـ 13 لغة
         self.supported_editions = {
-            'ar': ['ar'],
-            'en': ['en.pickthall', 'en.sahih', 'en.yusuf'],
-            'fr': ['fr.hamidullah'],
-            'es': ['es']
+            'ar': ['ar', 'ar.muyassar', 'ar.jalalayn'],
+            'en': ['en.pickthall', 'en.sahih', 'en.yusuf', 'en.shakir', 'en.hilali', 'en.asad'],
+            'id': ['id.indonesian', 'id.muntakhab'],
+            'tr': ['tr.diyanet', 'tr.ozturk', 'tr.yuksel'],
+            'fr': ['fr.hamidullah', 'fr.hamza'],
+            'es': ['es.cortes', 'es.garcia', 'es.asad'],
+            'de': ['de.bubenheim', 'de.khoury', 'de.zaidan'],
+            'ru': ['ru.kuliev', 'ru.porokhova', 'ru.sablukov'],
+            'ur': ['ur.jalandhry', 'ur.qadri', 'ur.najafi'],
+            'fa': ['fa.ansarian', 'fa.fooladvand', 'fa.makarem'],
+            'zh': ['zh.jian', 'zh.majian'],
+            'ja': ['ja.japanese'],
+            'ko': ['ko.korean']
         }
     
     def get_verse_translation(
@@ -218,21 +227,68 @@ class QuranCloudAPI:
     
     def _get_edition_display_name(self, lang: str, edition: str) -> str:
         """الحصول على اسم عرض الإصدار"""
-        # خريطة معرفات الإصدارات إلى أسماء واضحة
+        # خريطة معرفات الإصدارات إلى أسماء واضحة - موسّعة
         edition_names = {
             'ar': {
-                'ar': 'original'
+                'ar': 'original',
+                'ar.muyassar': 'muyassar',
+                'ar.jalalayn': 'jalalayn'
             },
             'en': {
                 'en.pickthall': 'pickthall',
                 'en.sahih': 'sahih',
-                'en.yusuf': 'yusuf'
+                'en.yusuf': 'yusuf',
+                'en.shakir': 'shakir',
+                'en.hilali': 'hilali_khan',
+                'en.asad': 'dr_ghali'
+            },
+            'id': {
+                'id.indonesian': 'indonesian',
+                'id.muntakhab': 'king_fahad'
+            },
+            'tr': {
+                'tr.diyanet': 'diyanet',
+                'tr.ozturk': 'turkish_ozturk',
+                'tr.yuksel': 'turkish_yuksel'
             },
             'fr': {
-                'fr.hamidullah': 'hamidullah'
+                'fr.hamidullah': 'hamidullah',
+                'fr.hamza': 'french'
             },
             'es': {
-                'es': 'spanish'
+                'es.cortes': 'spanish',
+                'es.garcia': 'spanish_garcia',
+                'es.asad': 'spanish_asad'
+            },
+            'de': {
+                'de.bubenheim': 'german',
+                'de.khoury': 'german_khoury',
+                'de.zaidan': 'german_zaidan'
+            },
+            'ru': {
+                'ru.kuliev': 'russian',
+                'ru.porokhova': 'russian_porokhova',
+                'ru.sablukov': 'russian_sablukov'
+            },
+            'ur': {
+                'ur.jalandhry': 'urdu',
+                'ur.qadri': 'urdu_jalandhry',
+                'ur.najafi': 'urdu_ahmed_raza'
+            },
+            'fa': {
+                'fa.ansarian': 'persian',
+                'fa.fooladvand': 'persian_fooladvand',
+                'fa.makarem': 'persian_makarem'
+            },
+            'zh': {
+                'zh.jian': 'chinese',
+                'zh.majian': 'chinese_simplified'
+            },
+            'ja': {
+                'ja.japanese': 'japanese'
+            },
+            'ko': {
+                'ko.korean': 'korean'
             }
         }
         

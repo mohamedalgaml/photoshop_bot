@@ -94,29 +94,77 @@ DATABASE_CONFIG = {
     }
 }
 
-# الترجمات المدعومة لكل لغة
+# الترجمات المدعومة لكل لغة - موسّعة بـ 40+ ترجمة
 QURAN_COM_TRANSLATIONS = {
     'ar': {
         'original': 'النص العربي الأصلي',
         'simple': 'النص العربي المبسط',
+        'muyassar': 'التفسير الميسر',
+        'jalalayn': 'تفسير الجلالين',
     },
     'en': {
         'pickthall': 'Pickthall - The Meaning of the Glorious Qur\'an',
-        'sahih': 'Saheeh International (One World)',
+        'sahih': 'Saheeh International',
         'yusuf': 'Yusuf Ali - The Holy Qur\'an',
-        'sahih_yusuf': 'Saheeh International & Yusuf Ali',
+        'shakir': 'Shakir - M. H. Shakir',
+        'dr_ghali': 'Dr. Ghali - Dr. Mustafa Khattab',
+        'hilali_khan': 'Hilali & Khan - Noble Quran',
+        'muhsin_khan': 'Muhsin Khan - The Meanings of the Noble Qur\'an',
+    },
+    'id': {
+        'indonesian': 'Bahasa Indonesia - Kementerian Agama',
+        'king_fahad': 'Terjemahan - Raja Fahd',
+        'quraish_shihab': 'Quraish Shihab - Tafsir Al-Misbah',
+    },
+    'tr': {
+        'diyanet': 'Diyanet İşleri - Turkish',
+        'turkish': 'Türkçe Meal - Elmalılı Hamdi Yazır',
+        'turkish_ozturk': 'Yaşar Nuri Öztürk - Turkish',
+        'turkish_yuksel': 'Edip Yüksel - Turkish',
     },
     'fr': {
         'hamidullah': 'Muhammad Hamidullah',
-        'denis': 'Denis Marmonier', 
+        'french': 'Français - Jacques Berque',
+        'french_rashid': 'Rashid Maash - Français',
     },
     'es': {
-        'spanish': 'Traducción del Corán al español',
-        'julio': 'Julio Cortés',
+        'spanish': 'Traducción Española - Julio Cortés',
+        'spanish_garcia': 'Muhammad Isa García - Español',
+        'spanish_asad': 'Muhammad Asad - Español',
+    },
+    'de': {
+        'german': 'Deutsch - Bubenheim & Elyas',
+        'german_khoury': 'Adel Theodor Khoury - Deutsch',
+        'german_zaidan': 'Amir Zaidan - Deutsch',
+    },
+    'ru': {
+        'russian': 'Русский - Эльмир Кулиев',
+        'russian_porokhova': 'Иман Валерия Порохова - Русский',
+        'russian_sablukov': 'Гордий Саблуков - Русский',
+    },
+    'ur': {
+        'urdu': 'اردو - مولانا محمد جوناگڑھی',
+        'urdu_jalandhry': 'Fateh Muhammad Jalandhry - اردو',
+        'urdu_ahmed_raza': 'احمد رضا خان - اردو',
+    },
+    'fa': {
+        'persian': 'فارسی - حسین انصاریان',
+        'persian_fooladvand': 'مهدی فولادوند - فارسی',
+        'persian_makarem': 'ناصر مکارم شیرازی - فارسی',
+    },
+    'zh': {
+        'chinese': '中文翻译 - Ma Jian',
+        'chinese_simplified': '简体中文 - 马坚',
+    },
+    'ja': {
+        'japanese': '日本語 - Japanese Translation',
+    },
+    'ko': {
+        'korean': '한국어 번역 - Korean Translation',
     }
 }
 
-# إعدادات اللغة الافتراضية
+# إعدادات اللغة الافتراضية - جميع اللغات المدعومة
 DEFAULT_LANGUAGE_SETTINGS = {
     'ar': {
         'default_translation': 'original',
@@ -128,6 +176,22 @@ DEFAULT_LANGUAGE_SETTINGS = {
     },
     'en': {
         'default_translation': 'sahih',
+        'max_chars_per_line': 40,
+        'font_family': 'Times New Roman, Arial',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'id': {
+        'default_translation': 'indonesian',
+        'max_chars_per_line': 42,
+        'font_family': 'Times New Roman, Arial',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'tr': {
+        'default_translation': 'diyanet',
         'max_chars_per_line': 40,
         'font_family': 'Times New Roman, Arial',
         'font_size': 20,
@@ -146,6 +210,62 @@ DEFAULT_LANGUAGE_SETTINGS = {
         'default_translation': 'spanish',
         'max_chars_per_line': 40,
         'font_family': 'Times New Roman, Arial',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'de': {
+        'default_translation': 'german',
+        'max_chars_per_line': 38,
+        'font_family': 'Times New Roman, Arial',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'ru': {
+        'default_translation': 'russian',
+        'max_chars_per_line': 40,
+        'font_family': 'Times New Roman, Arial Unicode MS',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'ur': {
+        'default_translation': 'urdu',
+        'max_chars_per_line': 45,
+        'font_family': 'Jameel Noori Nastaleeq, Arial Unicode MS',
+        'font_size': 24,
+        'direction': 'rtl',
+        'encoding': 'utf-8'
+    },
+    'fa': {
+        'default_translation': 'persian',
+        'max_chars_per_line': 45,
+        'font_family': 'Nazanin, Arial Unicode MS',
+        'font_size': 24,
+        'direction': 'rtl',
+        'encoding': 'utf-8'
+    },
+    'zh': {
+        'default_translation': 'chinese',
+        'max_chars_per_line': 35,
+        'font_family': 'SimSun, Microsoft YaHei',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'ja': {
+        'default_translation': 'japanese',
+        'max_chars_per_line': 35,
+        'font_family': 'MS Gothic, Yu Gothic',
+        'font_size': 20,
+        'direction': 'ltr',
+        'encoding': 'utf-8'
+    },
+    'ko': {
+        'default_translation': 'korean',
+        'max_chars_per_line': 35,
+        'font_family': 'Malgun Gothic, Gulim',
         'font_size': 20,
         'direction': 'ltr',
         'encoding': 'utf-8'

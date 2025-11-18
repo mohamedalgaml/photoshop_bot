@@ -54,7 +54,7 @@ class QuranPhotoshopBot:
     def __init__(self):
         """تهيئة البوت"""
         self.api = QuranAPIManager()
-        self.supported_languages = ['ar', 'en', 'fr', 'es']
+        self.supported_languages = ['ar', 'en', 'id', 'tr', 'fr', 'es', 'de', 'ru', 'ur', 'fa', 'zh', 'ja', 'ko']
         self.default_settings = {
             'arabic': {
                 'max_chars_per_line': 45,
@@ -66,6 +66,16 @@ class QuranPhotoshopBot:
                 'prefer_arabic_balance': False,
                 'preserve_meaning': True
             },
+            'indonesian': {
+                'max_chars_per_line': 42,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
+            'turkish': {
+                'max_chars_per_line': 40,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
             'french': {
                 'max_chars_per_line': 40,
                 'prefer_arabic_balance': False,
@@ -73,6 +83,41 @@ class QuranPhotoshopBot:
             },
             'spanish': {
                 'max_chars_per_line': 40,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
+            'german': {
+                'max_chars_per_line': 38,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
+            'russian': {
+                'max_chars_per_line': 40,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
+            'urdu': {
+                'max_chars_per_line': 45,
+                'prefer_arabic_balance': True,
+                'preserve_meaning': True
+            },
+            'persian': {
+                'max_chars_per_line': 45,
+                'prefer_arabic_balance': True,
+                'preserve_meaning': True
+            },
+            'chinese': {
+                'max_chars_per_line': 35,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
+            'japanese': {
+                'max_chars_per_line': 35,
+                'prefer_arabic_balance': False,
+                'preserve_meaning': True
+            },
+            'korean': {
+                'max_chars_per_line': 35,
                 'prefer_arabic_balance': False,
                 'preserve_meaning': True
             }
@@ -184,16 +229,24 @@ class QuranPhotoshopBot:
     
     def _get_language_settings(self, language: str) -> Dict:
         """الحصول على إعدادات اللغة"""
-        if language == 'ar':
-            return self.default_settings['arabic']
-        elif language == 'en':
-            return self.default_settings['english']
-        elif language == 'fr':
-            return self.default_settings['french']
-        elif language == 'es':
-            return self.default_settings['spanish']
-        else:
-            return self.default_settings['arabic']  # الافتراضي
+        language_map = {
+            'ar': 'arabic',
+            'en': 'english',
+            'id': 'indonesian',
+            'tr': 'turkish',
+            'fr': 'french',
+            'es': 'spanish',
+            'de': 'german',
+            'ru': 'russian',
+            'ur': 'urdu',
+            'fa': 'persian',
+            'zh': 'chinese',
+            'ja': 'japanese',
+            'ko': 'korean'
+        }
+        
+        settings_key = language_map.get(language, 'english')
+        return self.default_settings.get(settings_key, self.default_settings['arabic'])
     
     def get_supported_translations(self, language: str) -> List[str]:
         """الحصول على الترجمات المدعومة للغة"""

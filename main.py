@@ -31,6 +31,20 @@ def run_gui():
     """تشغيل واجهة المستخدم الرسومية"""
     try:
         import tkinter as tk
+        
+        # محاولة استخدام الواجهة المحسّنة أولاً
+        try:
+            from ui.main_interface_enhanced import EnhancedQuranPhotoshopGUI
+            
+            print("🎯 تشغيل الواجهة المحسّنة...")
+            root = tk.Tk()
+            app = EnhancedQuranPhotoshopGUI(root)
+            root.mainloop()
+            return
+        except ImportError:
+            print("⚠️ الواجهة المحسّنة غير متوفرة، استخدام الواجهة القياسية...")
+        
+        # الواجهة القياسية كبديل
         from ui.main_interface import QuranPhotoshopBotGUI
         
         print("🎯 تشغيل واجهة المستخدم الرسومية...")

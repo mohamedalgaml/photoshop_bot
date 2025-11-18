@@ -1,54 +1,56 @@
-# متطلبات روبوت ترجمات القرآن مع Photoshop - النسخة المدمجة النهائية
-# Requirements for Quran Photoshop Bot - Ultimate Version
+# متطلبات روبوت ترجمات القرآن مع Photoshop - النسخة المحسّنة 2.0
+# Requirements for Quran Photoshop Bot - Enhanced Version 2.0
 
 # ===== واجهات المستخدم =====
 # GUI Requirements
-tkinter
-tkinter-themes
+# tkinter (مدمج في Python)
 
 # ===== APIs وطلب الشبكة =====
 # API and Network Requests
 requests>=2.31.0
-httpx
-beautifulsoup4
-lxml
+httpx>=0.24.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
 
 # ===== معالجة البيانات =====
 # Data Processing
-jsonschema
-dataclasses
-typing-extensions
+# dataclasses (مدمج في Python 3.7+)
+# typing-extensions (مدمج في Python 3.8+)
 
 # ===== أتمتة Photoshop (Windows) =====
 # Photoshop Automation (Windows)
-pythoncom
-win32com.client
-comtypes
-python-comtypes-client
+pywin32>=305
+comtypes>=1.2.0
+
+# ===== معالجة ملفات PSD (جديد!) =====
+# PSD File Processing (NEW!)
+psd-tools>=1.9.0
+Pillow>=10.0.0
+aggdraw>=1.3.0
 
 # ===== معالجة النصوص =====
 # Text Processing
-arabic-reshaper
-python-bidi
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.0
 
 # ===== أدوات التطوير =====
 # Development Tools
-python-dotenv
-click
+python-dotenv>=1.0.0
+click>=8.1.0
 
 # ===== دعم Unicode =====
 # Unicode Support
-chardet
-
-# ===== قاعدة البيانات المحلية =====
-# Local Database
-sqlite3
+chardet>=5.0.0
 
 # ===== للأداء المحسن =====
 # For Enhanced Performance
-cachetools
-concurrent.futures
+cachetools>=5.3.0
 
 # ===== للتحقق من التبعيات =====
 # For Dependency Checking
-importlib-metadata
+importlib-metadata>=6.0.0
+
+# ===== اختبارات =====
+# Testing (Optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
