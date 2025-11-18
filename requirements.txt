@@ -1,0 +1,54 @@
+# متطلبات روبوت ترجمات القرآن مع Photoshop - النسخة المدمجة النهائية
+# Requirements for Quran Photoshop Bot - Ultimate Version
+
+# ===== واجهات المستخدم =====
+# GUI Requirements
+tkinter
+tkinter-themes
+
+# ===== APIs وطلب الشبكة =====
+# API and Network Requests
+requests>=2.31.0
+httpx
+beautifulsoup4
+lxml
+
+# ===== معالجة البيانات =====
+# Data Processing
+jsonschema
+dataclasses
+typing-extensions
+
+# ===== أتمتة Photoshop (Windows) =====
+# Photoshop Automation (Windows)
+pythoncom
+win32com.client
+comtypes
+python-comtypes-client
+
+# ===== معالجة النصوص =====
+# Text Processing
+arabic-reshaper
+python-bidi
+
+# ===== أدوات التطوير =====
+# Development Tools
+python-dotenv
+click
+
+# ===== دعم Unicode =====
+# Unicode Support
+chardet
+
+# ===== قاعدة البيانات المحلية =====
+# Local Database
+sqlite3
+
+# ===== للأداء المحسن =====
+# For Enhanced Performance
+cachetools
+concurrent.futures
+
+# ===== للتحقق من التبعيات =====
+# For Dependency Checking
+importlib-metadata
