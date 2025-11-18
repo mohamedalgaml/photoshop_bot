@@ -1,0 +1,276 @@
+{
+  "timestamp": "2025-11-19T04:05:33.083290",
+  "summary": {
+    "passed": 42,
+    "failed": 1,
+    "skipped": 1,
+    "total": 44,
+    "success_rate": "95.5%"
+  },
+  "results": [
+    {
+      "test": "التحقق من اللغات المدعومة (13 لغة)",
+      "status": "PASS",
+      "message": "جميع 11 لغة موجودة",
+      "timestamp": "2025-11-19T04:05:32.183210"
+    },
+    {
+      "test": "التحقق من الترجمات المتعددة لكل لغة",
+      "status": "PASS",
+      "message": "إجمالي 34 ترجمة",
+      "timestamp": "2025-11-19T04:05:32.183227"
+    },
+    {
+      "test": "التحقق من الإندونيسية والتركية",
+      "status": "PASS",
+      "message": "ID: 3, TR: 4",
+      "timestamp": "2025-11-19T04:05:32.183238"
+    },
+    {
+      "test": "التحقق من إعدادات 3 أسطر",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.183247"
+    },
+    {
+      "test": "التحقق من إعدادات RTL للغات العربية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.183259"
+    },
+    {
+      "test": "الاتصال بـ API الأساسي",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.241921"
+    },
+    {
+      "test": "جلب ترجمة إنجليزية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.273148"
+    },
+    {
+      "test": "جلب ترجمة إندونيسية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.277267"
+    },
+    {
+      "test": "جلب ترجمة تركية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.281131"
+    },
+    {
+      "test": "جلب ترجمة فرنسية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.284883"
+    },
+    {
+      "test": "جلب ترجمة ألمانية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.288597"
+    },
+    {
+      "test": "جلب ترجمة روسية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.293069"
+    },
+    {
+      "test": "جلب آية البقرة 255 (آية الكرسي)",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.306951"
+    },
+    {
+      "test": "التحقق من صحة رقم آية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.334152"
+    },
+    {
+      "test": "تقسيم نص قصير",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.338620"
+    },
+    {
+      "test": "تقسيم نص متوسط (3 أسطر)",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.338651"
+    },
+    {
+      "test": "تقسيم نص طويل",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.338676"
+    },
+    {
+      "test": "الحفاظ على حد الأحرف لكل سطر",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.338689"
+    },
+    {
+      "test": "التحقق من وجود وحدة استخراج PSD",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.942664"
+    },
+    {
+      "test": "التحقق من دوال الاستخراج",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.942695"
+    },
+    {
+      "test": "اختبار اكتشاف النص العربي",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.943077"
+    },
+    {
+      "test": "ملاحظة: اختبار Photoshop يتطلب Windows",
+      "status": "SKIP",
+      "message": "يتطلب Photoshop على Windows",
+      "timestamp": "2025-11-19T04:05:32.943091"
+    },
+    {
+      "test": "التحقق من وجود الواجهة المحسّنة",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:32.944412"
+    },
+    {
+      "test": "استيراد وحدة الواجهة",
+      "status": "FAIL",
+      "message": "cannot import name 'EnhancedQuranPhotoshopBotGUI' from 'ui.main_interface_enhanced' (/workspace/quran-bot/ui/main_interface_enhanced.py)",
+      "timestamp": "2025-11-19T04:05:33.077326"
+    },
+    {
+      "test": "التحقق من الواجهة الأصلية (احتياطي)",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078144"
+    },
+    {
+      "test": "1. مصدر البيانات: quran.com",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078173"
+    },
+    {
+      "test": "2. ترجمات متعددة لكل لغة",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078179"
+    },
+    {
+      "test": "3. دعم الآيات الجزئية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078184"
+    },
+    {
+      "test": "4. عدم الإكمال التلقائي",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078190"
+    },
+    {
+      "test": "5. تقسيم ذكي لـ 3 أسطر",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078195"
+    },
+    {
+      "test": "6. دعم قوالب PSD",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078200"
+    },
+    {
+      "test": "7. واجهة مستخدم سهلة",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078205"
+    },
+    {
+      "test": "8. دعم Windows + Photoshop COM",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.078210"
+    },
+    {
+      "test": "وجود الملف الرئيسي",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.079048"
+    },
+    {
+      "test": "وجود ملف المتطلبات",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.079655"
+    },
+    {
+      "test": "وجود التوثيق الأصلي",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080266"
+    },
+    {
+      "test": "وجود التوثيق المحدث",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080822"
+    },
+    {
+      "test": "وجود إعدادات المشروع",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080840"
+    },
+    {
+      "test": "وجود API القرآن",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080871"
+    },
+    {
+      "test": "وجود الروبوت الرئيسي",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080888"
+    },
+    {
+      "test": "وجود استخراج PSD",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080905"
+    },
+    {
+      "test": "وجود أتمتة Photoshop",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080922"
+    },
+    {
+      "test": "وجود الواجهة الأصلية",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080938"
+    },
+    {
+      "test": "وجود الواجهة المحسّنة",
+      "status": "PASS",
+      "message": "",
+      "timestamp": "2025-11-19T04:05:33.080955"
+    }
+  ]
+}
